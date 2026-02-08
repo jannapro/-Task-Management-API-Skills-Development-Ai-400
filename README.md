@@ -21,5 +21,5 @@ A collection of hands-on skills for students to explore and practice when learni
 | **xlsx** | Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization |
 ### Demo Video
 
-[![Demo Video](https://img.youtube.com/vi/K5i91TCMRUc/0.jpg)](https://www.youtube.com/watch?v=K5i91TCMRUc)
+[![Demo Video](https://cdn.loom.com/sessions/thumbnails/8869418e47cc486da44f987fbfbf3d80-with-play.gif)](https://www.loom.com/share/8869418e47cc486da44f987fbfbf3d80)
 
